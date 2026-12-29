@@ -21,7 +21,7 @@
  * This header includes ODM specific table and variable for AudioHAL and AudioProxy
  */
 /* Audio Streams Table for readable log messages */
-char * stream_table[ASTREAM_CNT];
+extern char * stream_table[ASTREAM_CNT];
 
 /**
  ** Audio Usage Table for readable log messages
