@@ -18,6 +18,7 @@
 #define VENDOR_SAMSUNG_SLSI_HARDWARE_EDEN_RUNTIME_V1_0_EDENRUNTIME_H
 
 #include <memory>
+#include <functional>
 #include <vector>
 #include <mutex>
 #include <thread>

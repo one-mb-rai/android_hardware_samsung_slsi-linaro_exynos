@@ -30,6 +30,7 @@
 #define __THERMAL_EXYNOS_H__
 
 #include <vector>
+#include <functional>
 #include <set>
 #include <thread>
 
