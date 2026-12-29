@@ -18,6 +18,9 @@
 #define __EXYNOS_AUDIOHAL_LOG_H__
 
 
+#ifndef AUDIO_MODE_CNT
+#define AUDIO_MODE_CNT (AUDIO_MODE_ASSISTANT_CONVERSATION + 1)
+#endif
 char * audiomode_table[AUDIO_MODE_CNT] = {
     [AUDIO_MODE_NORMAL]             = "normal mode",
     [AUDIO_MODE_RINGTONE]           = "ringtone mode",

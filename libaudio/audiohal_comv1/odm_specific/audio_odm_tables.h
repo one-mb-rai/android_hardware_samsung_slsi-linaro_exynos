@@ -51,6 +51,9 @@ extern char * offload_msg_table[OFFLOAD_MSG_MAX];
 /**
  ** Audio log
  **/
+#ifndef AUDIO_MODE_CNT
+#define AUDIO_MODE_CNT (AUDIO_MODE_ASSISTANT_CONVERSATION + 1)
+#endif
 extern char * audiomode_table[AUDIO_MODE_CNT];
 extern char * callmode_table[CALL_MODE_CNT];
 #endif  // __ODM_AUDIOHAL_TABLE_H__
